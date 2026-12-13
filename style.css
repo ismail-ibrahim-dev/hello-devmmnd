@@ -1,0 +1,28 @@
+body {
+  margin: 0;
+  padding: 24px;
+  font-family: Arial, sans-serif;
+  background: #f2f4f8;
+  color: #1f2937;
+}
+
+.card {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 32px;
+  background: white;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.card img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
