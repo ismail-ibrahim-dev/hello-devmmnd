@@ -15,12 +15,12 @@ body {
   text-align: center;
 }
 
-.card img {
-  width: 150px;
-  height: 150px;
-  border-radius: 50%;
-  object-fit: cover;
+ .card img {
+  width: 220px;
+  height: auto;
+  border-radius: 12px;
 }
+
 
 ul {
   list-style: none;
